@@ -1,0 +1,14 @@
+/Users/barbarosilhan/Desktop/dependency/bin/Debug/net6.0/DependencyInjectionExample
+/Users/barbarosilhan/Desktop/dependency/bin/Debug/net6.0/DependencyInjectionExample.deps.json
+/Users/barbarosilhan/Desktop/dependency/bin/Debug/net6.0/DependencyInjectionExample.runtimeconfig.json
+/Users/barbarosilhan/Desktop/dependency/bin/Debug/net6.0/DependencyInjectionExample.dll
+/Users/barbarosilhan/Desktop/dependency/bin/Debug/net6.0/DependencyInjectionExample.pdb
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.GeneratedMSBuildEditorConfig.editorconfig
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.AssemblyInfoInputs.cache
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.AssemblyInfo.cs
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.csproj.CoreCompileInputs.cache
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.dll
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/refint/DependencyInjectionExample.dll
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.pdb
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/DependencyInjectionExample.genruntimeconfig.cache
+/Users/barbarosilhan/Desktop/dependency/obj/Debug/net6.0/ref/DependencyInjectionExample.dll
